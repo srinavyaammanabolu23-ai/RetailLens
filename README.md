@@ -1,4 +1,4 @@
-# Retail Sales & Profit Analysis | Excel + SQL
+# RetailLens | Retail Sales & Profit Analysis
 
 **Worked practice project** using 240 synthetic orders across Hyderabad, Bengaluru and Chennai, Sep–Nov 2026. Eight products, two channels. The dataset is fictional and does not describe an actual business. This is an AI-assisted reference for learning and verification; independently reproduce and explain the analysis before presenting it as your own work.
 
