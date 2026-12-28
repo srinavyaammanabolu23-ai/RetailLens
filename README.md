@@ -1,5 +1,7 @@
 # RetailLens | Retail Sales & Profit Analysis
 
+**[Open RetailLens live dashboard](https://srinavyaammanabolu23-ai.vercel.app/)**
+
 **Worked practice project** using 240 synthetic orders across Hyderabad, Bengaluru and Chennai, Sep–Nov 2026. Eight products, two channels. The dataset is fictional and does not describe an actual business. This is an AI-assisted reference for learning and verification; independently reproduce and explain the analysis before presenting it as your own work.
 
 ## Business objective
@@ -51,7 +53,7 @@ Review promotions by product and margin, investigate the October-to-November mar
 
 The `web/` folder contains the deploy-ready static RetailLens dashboard. It uses the same synthetic transactions and product costs, offers city/month/channel/category filters, interactive KPI and bar-chart summaries, transaction browsing, filtered CSV export, and the complete workbook download. No backend, account data or API keys are needed.
 
-To preview locally, open `web/index.html`. For Vercel, import this repository and set the Root Directory to `web`, framework preset Other (static), no build command, and output directory `.`. A deployment exists from the original profile repository; the public production URL has not been verified yet. This standalone repository is a complete source copy for portfolio pinning.
+To preview locally, open `web/index.html`. For Vercel, import this repository and set the Root Directory to `web`, framework preset Other (static), no build command, and output directory `.`. The [production deployment](https://srinavyaammanabolu23-ai.vercel.app/) currently builds from the original profile repository. This standalone repository contains the complete source for the portfolio.
 
 ### Analyze your own shop data
 
